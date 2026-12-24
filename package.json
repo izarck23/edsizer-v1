@@ -2,12 +2,9 @@
   "name": "edsizer",
   "version": "1.0.0",
   "private": true,
-  "description": "Edsizer — Image Editor & Design Studio",
+  "description": "Edsizer Image Editor and Design Studio",
   "scripts": {
-    "start": "serve . -l tcp://0.0.0.0:3000"
-  },
-  "dependencies": {
-    "serve": "^14.2.4"
+    "start": "node server.js"
   },
   "engines": {
     "node": ">=18"
